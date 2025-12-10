@@ -1,0 +1,17 @@
+{
+	"extends": "./tsconfig.base.json",
+	"compilerOptions": {
+		"noEmit": true,
+
+		// Environment Settings
+		"module": "nodenext",
+		"target": "esnext", // Latest
+		"moduleResolution": "nodenext",
+		"lib": [
+			"esnext", // Latest
+			// Production側のlibも含める
+			"dom"
+		],
+		"types": ["node"]
+	}
+}

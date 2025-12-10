@@ -1,0 +1,23 @@
+{
+	"extends": "./tsconfig.base.json",
+	"include": ["**/*.ts"],
+	"exclude": ["built/", "**/*.spec.ts"],
+	"compilerOptions": {
+		// File Layout
+		"outDir": "./built",
+
+		// Environment Settings
+		"module": "esnext",
+		"target": "esnext", // ES2025
+		"moduleResolution": "bundler",
+		"lib": [
+			"esnext", // ES2025
+			"dom"
+		],
+
+		// Other Outputs
+		"sourceMap": true,
+		"declaration": true,
+		"declarationMap": true
+	}
+}

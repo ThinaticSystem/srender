@@ -1,0 +1,21 @@
+{
+	"compilerOptions": {
+		"composite": true,
+		// File Layout
+		"rootDir": "./src",
+
+		// Stricter Typechecking Options
+		"noUncheckedIndexedAccess": true,
+
+		// Recommended Options
+		"strict": true,
+		"verbatimModuleSyntax": true,
+		"isolatedModules": true,
+		"noUncheckedSideEffectImports": true,
+		"moduleDetection": "force",
+		"skipLibCheck": true,
+
+		"rewriteRelativeImportExtensions": true,
+		"erasableSyntaxOnly": true
+	}
+}
