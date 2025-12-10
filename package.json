@@ -1,0 +1,21 @@
+{
+	"packageManager": "pnpm@10.26.1",
+	"name": "srender",
+	"description": "",
+	"version": "0.1.0",
+	"type": "module",
+	"main": "built/index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"license": "MIT",
+	"author": "ThinaticSystem",
+	"keywords": [
+		"html",
+		"typescript",
+		"javascript"
+	],
+	"devDependencies": {
+		"@biomejs/biome": "2.3.10"
+	}
+}

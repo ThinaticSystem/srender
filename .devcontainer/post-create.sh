@@ -11,3 +11,7 @@ if [ -f "$user_script_file" ]; then
 	# shellcheck disable=SC1090
 	. "$user_script_file"
 fi
+
+# Install pnpm dependencies
+pnpm install \
+	--frozen-lockfile
