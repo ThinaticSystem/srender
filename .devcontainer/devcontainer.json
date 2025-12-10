@@ -17,6 +17,9 @@
 	"postCreateCommand": ".devcontainer/post-create.sh",
 	"customizations": {
 		"vscode": {
+			"settings": {
+				"editor.defaultFormatter": "biomejs.biome"
+			},
 			"extensions": [
 				"EditorConfig.EditorConfig@0.17.4",
 				"biomejs.biome@3.3.0",
